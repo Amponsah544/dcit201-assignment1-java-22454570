@@ -99,13 +99,39 @@ The getRegistrationNumber() method in the Vehicle class is declared using the fi
 Question 3 – Polymorphism
 
 How to run
-(To be completed after writing and testing Q3.)
+java PayrollTest.java
 
 Program Output
-(To be added after running the program.)
+
+Staff ID: UG001 Name: Kwame Mensah Role: Salaried Pay: 5000.0
+Salaried employee
+-----------------------
+Staff ID: UG002 Name: Ama Boateng Role: Hourly Pay: 3800.0
+Hours worked: 180.0
+-----------------------
+Staff ID: UG003 Name: Kofi Asare Role: Commission Pay: 4000.0
+Sales total: GHS 10000.0
+-----------------------
+Staff ID: UG004 Name: Akosua Owusu Role: Intern Pay: 1200.0
+Fixed stipend: GHS 1200.00
+-----------------------
+Total Payroll: GHS 14000.0
+Default Bonus: GHS 500.0
+15% Bonus: GHS 750.0
 
 In Your README
-(Answer the question provided in the assignment.)
+Answers to  the question provided in the assignment.
+1. Where is compile-time polymorphism demonstrated?
+
+Compile-time polymorphism is demonstrated through method overloading in the Payroll class. The calculateBonus() method has two versions: one accepts an Employee object, while the other accepts an Employee object and a percentage.
+
+2. Where is runtime polymorphism demonstrated?
+
+Runtime polymorphism is demonstrated through method overriding in the employee subclasses. The HourlyEmployee and CommissionEmployee classes override calculatePay() and getRole().
+
+3. Why does each employee display the correct role when stored in an Employee[] array?
+
+Although the array reference type is Employee, each element refers to an actual employee object. Java uses runtime polymorphism to execute the overridden methods belonging to the actual object.
 
 ---
 
