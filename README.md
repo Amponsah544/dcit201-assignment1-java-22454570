@@ -65,15 +65,34 @@ If the balance were public, other classes or users could directly modify it with
 ---
 
 Question 2 – Inheritance
+The Vehicle class serves as the parent class. Trotro, Taxi and IntercityBus inherit from Vehicle. VipBus extends IntercityBus and inherits its properties and methods.
+
+      Vehicle
+      /   |    \
+Trotro  Taxi  IntercityBus
+                  |
+               VipBus
 
 How to run
-(To be completed after writing and testing Q2.)
+Run java Vehicle.java in the terminal
 
 Program Output
-(To be added after running the program.)
+Reg: GR12347 | Capacity: 16 Route: Madina
+Fare for 20 km: GHS 316.0
+--------------------------------
+Reg: GA1467 | Capacity: 4 | A/C: Yes
+Fare for 20 km: GHS 60.0
+--------------------------------
+Reg: AD 236788 | Capacity: 81 | Company: STC
+Fare for 20 km: GHS 130.0
+--------------------------------
+Reg: BA 3671 | Capacity: 90 | Company: VIP | Wi-Fi: Yes
+Fare for 20 km: GHS 225.0
+--------------------------------
 
-In Your README
-(Answer the question provided in the assignment.)
+Answers to the questions
+
+The getRegistrationNumber() method in the Vehicle class is declared using the final keyword. This prevents subclasses such as Taxi from overriding the method. When I attempted to override it, the compiler produced the error "overridden method is final". This demonstrates that the final keyword prevents method overriding.
 
 ---
 
