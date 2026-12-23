@@ -13,13 +13,54 @@ GitHub Repository: https://github.com/Amponsah544/dcit201-assignment1-java-22454
 Question 1 – Encapsulation
 
 How to run
-(To be completed after writing and testing Q1.)
+1. Open the q1-encapsulation folder.
+2. Open the terminal in that folder.
+3. Compile the program using:
+   javac MoMoWallet.java WalletTest.java
+4. Run the program using:
+   java WalletTest
 
 Program Output
-(To be added after running the program.)
+true
+false
 
-In Your README
-(Answer the question provided in the assignment.)
+false
+true
+
+true
+true
+
+false
+Additional withdrawal test:
+false
+PIN change test:
+true
+false
+true
+Invalid phone number test:
+Invalid phone number
+Final wallet details:
+Ama (054****567): GHS 500.00
+Kofi (054****543): GHS 0.00
+Ama's transaction count: 5
+Kofi's transaction count: 2
+false
+false
+Daily limit test:
+true
+true
+false
+John (024****567): GHS 2000.00
+
+(Answers to the question provided in the assignment.)
+
+1. Why did you not provide setBalance() and getPin() methods?
+I did not provide a setBalance() method because the balance should only change through valid wallet operations such as deposits, withdrawals and transfers. This protects the wallet from unauthorized or incorrect balance changes. I also did not provide a getPin() method because the PIN is confidential information. Allowing other classes to access it could compromise the security of the wallet.
+
+2. What could go wrong if balance were public?
+If the balance were public, other classes or users could directly modify it without following the wallet's rules. For example, someone could increase the balance without making a deposit or reduce it without performing a withdrawal. This would compromise the accuracy, security and reliability of the wallet. Therefore, the balance is declared private and accessed through controlled methods.
+
+
 
 ---
 
