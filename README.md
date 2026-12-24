@@ -138,13 +138,43 @@ Although the array reference type is Employee, each element refers to an actual 
 Question 4 – Abstraction
 
 How to run
-(To be completed after writing and testing Q4.)
+javac *.java
+java NotificationTest
 
 Program Output
-(To be added after running the program.)
+Channel: SMS | Recipient: 0241234567 | Message: Your registration was successf... | Cost: GHS 0.05
+Failure: Invalid recipient
+Channel: SMS | Recipient: 0551234567 | Message: This is a long student notific... | Cost: GHS 0.1
+Channel: Email | Recipient: student@example.com | Message: Your examination timetable is ... | Cost: GHS 0.0
+Channel: Push | Recipient: tok_12345678 | Message: You have a new announcement. | Cost: GHS 0.0
+
+Total Cost: GHS 0.15
+
+Scheduling Notifications:
+SMS scheduled for 2027-01-05 09:00
+SMS scheduled for 2027-01-05 09:00
+Email scheduled for 2027-01-05 09:00
 
 In Your README
-(Answer the question provided in the assignment.)
+Why is Notification an Abstract Class?
+
+Notification is an abstract class because it represents the general idea of a notification rather than a specific notification channel.
+It contains shared fields such as recipient and message, a constructor, getters and a final send() method.It also declares abstract methods that subclasses must implement according to their notification channels.An abstract class cannot be instantiated directly. It must be extended by a concrete subclass.
+
+Why is Schedulable an Interface?
+
+Schedulable is an interface because it defines a capability or contract that a class can implement.
+It declares the schedule() method without providing the notification-specific implementation.SMS and Email implement Schedulable because they support scheduling, while PushNotification does not.
+
+ Attempting to Instantiate Notification
+
+Attempting to create an object directly from the abstract Notification class produces a compilation error.
+
+compilation error message
+NotificationTest.java:59: error: Notification is abstract; cannot be instantiated
+    Notification test = new Notification("0241234567", "Hello");
+
+
 
 ---
 
@@ -152,4 +182,6 @@ AI Usage Declaration
 
 AI tools used: ChatGPT.
 
-Purpose: To understand Object-Oriented Programming concepts and receive explanations of programming errors. All assignment code is written and understood by me.
+Purpose: ChatGPT was used to explain Object-Oriented Programming concepts, clarify assignment requirements, provide guidance on Java syntax, and help identify and understand programming errors.
+
+Student Contribution: All assignment code was written, tested, and understood by me. I used AI assistance for learning and guidance, not to replace my own understanding or implementation.
