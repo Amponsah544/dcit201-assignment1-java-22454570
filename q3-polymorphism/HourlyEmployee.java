@@ -1,3 +1,8 @@
+
+// Name: Amponsah Dennis
+// Student ID: 22454570
+// Question: Q4 - Polymorphism
+
 public class HourlyEmployee extends Employee{
     private double hourlyRate;
     private double hoursWorked;

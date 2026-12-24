@@ -1,3 +1,6 @@
+// Name: Amponsah Dennis
+// Student ID: 22454570
+// Question: Q4 - Polymorphism
 public class CommissionEmployee extends Employee {
 
     private double salesTotal;

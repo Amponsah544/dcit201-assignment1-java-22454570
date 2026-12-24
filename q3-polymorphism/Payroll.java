@@ -1,3 +1,7 @@
+// Name: Amponsah Dennis
+// Student ID: 22454570
+// Question: Q4 - Polymorphism
+
 public class Payroll {
 
     public static double totalPayroll(Employee[] staff) {
