@@ -52,7 +52,7 @@ true
 false
 John (024****567): GHS 2000.00
 
-(Answers to the question provided in the assignment.)
+Answers to the question provided in the assignment
 
 1. Why did you not provide setBalance() and getPin() methods?
 I did not provide a setBalance() method because the balance should only change through valid wallet operations such as deposits, withdrawals and transfers. This protects the wallet from unauthorized or incorrect balance changes. I also did not provide a getPin() method because the PIN is confidential information. Allowing other classes to access it could compromise the security of the wallet.
